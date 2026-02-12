@@ -10,7 +10,7 @@ async function setup() {
         database: process.env.DB_NAME
     });
 
-    console.log('database connected successfully now you do any thing.');
+    console.log('database connected successfully.');
 
     try {
         // Create categories table
