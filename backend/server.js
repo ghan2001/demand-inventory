@@ -47,7 +47,7 @@ app.use('/api/offers', offerRoutes);
 
 // Basic Server Start
 app.get('/', (req, res) => {
-    res.send('Inventory Demand API is running');
+    res.send('Inventory Demand API is running successfully');
 });
 
 app.listen(port, () => {
