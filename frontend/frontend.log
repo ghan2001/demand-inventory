@@ -1,0 +1,81 @@
+nohup: ignoring input
+
+> frontend@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 2.2s
+ ○ Compiling /offers ...
+ ✓ Compiled /offers in 1525ms (402 modules)
+ ⚠ You have added a custom /_error page without a custom /404 page. This prevents the 404 page from being auto statically optimized.
+See here for info: https://nextjs.org/docs/messages/custom-error-no-custom-404
+ GET /_next/static/webpack/75db8b45f7cbfc17.webpack.hot-update.json 404 in 1750ms
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET /offers 200 in 1760ms
+ GET /offers 200 in 130ms
+ GET /offers 200 in 22ms
+ ○ Compiling /products ...
+ ✓ Compiled /products in 1774ms (618 modules)
+ ○ Compiling /products/form ...
+ ⨯ ./pages/products/form.js
+Error: 
+  [31mx[0m Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+     ,-[[36;1;4m/var/www/html/inventory-demand-project/frontend/pages/products/form.js[0m:267:1]
+ [2m267[0m |                 `}</style>
+ [2m268[0m |             </div>
+ [2m269[0m |             );
+ [2m270[0m | }
+     : [31;1m^[0m
+     `----
+
+  [31mx[0m Unexpected eof
+     ,-[[36;1;4m/var/www/html/inventory-demand-project/frontend/pages/products/form.js[0m:268:1]
+ [2m268[0m |             </div>
+ [2m269[0m |             );
+ [2m270[0m | }
+     `----
+
+Caused by:
+    Syntax Error
+<w> [webpack.cache.PackFileCacheStrategy] Restoring pack failed from /var/www/html/inventory-demand-project/frontend/.next/cache/webpack/client-development-fallback.pack.gz: Error: incorrect header check
+ ⨯ ./pages/products/form.js
+Error: 
+  [31mx[0m Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+     ,-[[36;1;4m/var/www/html/inventory-demand-project/frontend/pages/products/form.js[0m:267:1]
+ [2m267[0m |                 `}</style>
+ [2m268[0m |             </div>
+ [2m269[0m |             );
+ [2m270[0m | }
+     : [31;1m^[0m
+     `----
+
+  [31mx[0m Unexpected eof
+     ,-[[36;1;4m/var/www/html/inventory-demand-project/frontend/pages/products/form.js[0m:268:1]
+ [2m268[0m |             </div>
+ [2m269[0m |             );
+ [2m270[0m | }
+     `----
+
+Caused by:
+    Syntax Error
+ GET /products/form 500 in 2621ms
+ GET /products 500 in 28ms
+ ✓ Compiled /_error in 1164ms (622 modules)
+ GET /_next/static/webpack/77995e187d751f0b.webpack.hot-update.json 500 in 735ms
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ GET /products 200 in 146ms
+ ○ Compiling /checkout ...
+ ✓ Compiled /checkout in 1045ms (639 modules)
+ ✓ Compiled /orders/history in 484ms (637 modules)
+ ○ Compiling / ...
+ ✓ Compiled / in 4.3s (1447 modules)
+ ○ Compiling /categories ...
+ ✓ Compiled /categories in 1671ms (1451 modules)
+ ○ Compiling /roles ...
+ ✓ Compiled /roles in 598ms (1455 modules)
+ ✓ Compiled /offers in 428ms (1459 modules)
+ ✓ Compiled /users in 464ms (1463 modules)
